@@ -965,3 +965,8 @@
 - [ ] https://remotive.com/remote/jobs/sales/sales-director-crypto-4863865 | Inca Digital | Sales Director, Crypto [4.15/5 — blockchain data analytics; ⚠️ Remotive listing says US-remote — verify SA eligible vs. EMEA listing above; check for overlap]
 - [ ] https://jobs.a16z.com/jobs/matter-labs/363590d9-552e-455a-9663-124a2990a3ea--account-executive-financial-markets | Matter Labs | Account Executive, Financial Markets [3.95/5 — institutional financial markets sales; ⚠️ London-listed — verify globally remote eligible from SA]
 - [ ] https://weworkremotely.com/remote-jobs/fin-senior-customer-success-manager | Fin | Senior Customer Success Manager [3.63/5 — AI customer service SaaS; globally remote ✓; Nov 28 deadline; ⚠️ not fintech domain — lower priority]
+
+## Added 2026-11-19
+
+- [ ] https://himalayas.app/companies/bridgewise/jobs/regional-sales-director-south-africa-dubai | Bridgewise | Regional Sales Director, South Africa & Dubai [⭐ 4.50/5 — AI-powered capital markets data & analytics; MEA territory ✓; SA remote eligible ✓; posted 2026-11-18 (fresh) ✓; ⚠️ verify canonical URL — himalayas.app blocked in scanner]
+- [ ] https://resumegeni.com/jobs/sales-director-verto-11615852bc | Verto | Sales Director, South Africa [4.20/5 — cross-border FX & payments for African institutions; exceptional domain fit; ⚠️ ~Mar 2026 posting (likely stale); hybrid Cape Town listed — verify remote from JHB and still active]

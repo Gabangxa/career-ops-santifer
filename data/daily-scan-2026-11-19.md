@@ -1,0 +1,107 @@
+# Daily Scan — 2026-11-19
+
+**Scanner:** career-ops automated scan
+**Profile:** Sokhana Caza — Sales Director (Fintech / FX / Crypto)
+**Run time:** 2026-11-19
+
+---
+
+## Results Summary
+
+| Metric | Count |
+|--------|-------|
+| Search queries run | 11 web searches |
+| Greenhouse API fetches | 10 attempted — **all blocked** (see note below) |
+| Raw candidates evaluated | ~15 |
+| Dedup vs pipeline (last updated 2026-11-16, 968 lines) | 13 duplicates skipped |
+| Genuinely new | 2 |
+| Above threshold (≥ 3.5) | 2 |
+| Added to pipeline | 2 |
+
+---
+
+## ⚠️ Network Limitation Notice
+
+The following domains are **blocked in this cloud execution environment** and could not be fetched directly. Listings from these sources were surface-only (search snippet metadata, not verified live pages):
+
+- `boards-api.greenhouse.io` — Greenhouse JSON APIs (Fireblocks, Chainalysis, Airwallex, Coinbase, Circle, Wise, Nium, Tipalti, Luno, Gemini)
+- `job-boards.greenhouse.io` / `boards.greenhouse.io` — Greenhouse board pages
+- `weworkremotely.com`, `remotive.com`, `web3.career`, `startup.jobs`, `builtin.com`, `himalayas.app`
+
+**Fallback used:** web search engine queries to surface snippets; offer verification not possible for blocked domains.
+
+**Recommended fix:** Add blocked domains to the network allowlist in the cloud environment policy, or supplement with periodic local-session scans for Greenhouse targets.
+
+---
+
+## New Matches Added to Pipeline
+
+### 1. ⭐ Bridgewise — Regional Sales Director, South Africa & Dubai
+**Score: 4.50/5**
+**URL:** https://himalayas.app/companies/bridgewise/jobs/regional-sales-director-south-africa-dubai
+**Company:** Bridgewise (AI-powered capital markets data & analytics, institutional clients)
+**Posted:** 2026-11-18 (yesterday — fresh)
+**Remote:** SA-remote eligible (listed on himalayas.app, a remote-first board)
+**Territory:** South Africa & Dubai / MEA region
+
+| Dimension | Weight | Score | Notes |
+|-----------|--------|-------|-------|
+| Archetype fit | 35% | 4.5 | Sales Director title; MEA territory ownership; B2B enterprise sales to FIs |
+| Domain relevance | 25% | 5.0 | Capital markets AI/data analytics — direct overlap with Bloomberg LP background |
+| Seniority match | 20% | 4.0 | Director-level; 7+ yrs req vs Sokhana's 10+ |
+| Remote-friendly | 20% | 4.5 | SA remote eligible; listed on remote-first board |
+
+**Weighted total: 4.50/5**
+
+Key fit signals: Capital markets data, institutional clients (banks, asset managers, hedge funds), Africa/MEA territory, fresh posting.
+⚠️ Himalayas domain was blocked — canonical job URL not confirmed. Verify listing is active before applying.
+
+---
+
+### 2. Verto — Sales Director, South Africa ⚠️ Verify before actioning
+**Score: 4.20/5**
+**URL:** https://resumegeni.com/jobs/sales-director-verto-11615852bc
+**Company:** Verto (cross-border FX & payments for emerging markets, Africa-focused)
+**Posted:** ~March 2026 (~8 months ago — likely stale)
+**Remote:** Hybrid Cape Town listed; Johannesburg remote not confirmed
+
+| Dimension | Weight | Score | Notes |
+|-----------|--------|-------|-------|
+| Archetype fit | 35% | 4.5 | Sales Director title; Africa-focused FX/payments territory |
+| Domain relevance | 25% | 5.0 | Cross-border FX for African institutions — exceptional Bloomberg LP overlap |
+| Seniority match | 20% | 4.0 | Director-level match |
+| Remote-friendly | 20% | 2.5 | Hybrid Cape Town listed; not confirmed remote-eligible from JHB |
+
+**Weighted total: 4.20/5**
+
+Key fit signals: African FX/payments market is Sokhana's exact domain. Very strong archetype and domain alignment.
+⚠️ ~8-month-old posting — likely expired. Hybrid Cape Town may not be negotiable from Johannesburg. Canonical URL (`vertofx.teamtailor.com`) was blocked. Low-priority; check manually before actioning.
+
+---
+
+## Already in Pipeline — Skipped (Duplicates from 2026-11-16)
+
+| Role | Company | Score | Added |
+|------|---------|-------|-------|
+| VP Sales, EMEA | Zero Hash | 4.60/5 | 2026-11-16 |
+| AE, Institutional Sales | Matter Labs | 4.35/5 | 2026-11-16 |
+| Sales Director, EMEA | Inca Digital | 4.35/5 | 2026-11-16 |
+| Senior AE, Payment | DataVisor | 4.23/5 | 2026-11-16 |
+| VP/Director, Futures Sales (Eurex) | DV Trading | 4.20/5 | 2026-11-16 |
+| VP/Director, US Futures | DV Trading | 4.20/5 | 2026-11-16 |
+| Sales Director, Crypto | Inca Digital | 4.15/5 | 2026-11-16 |
+| AE, Financial Markets | Matter Labs | 3.95/5 | 2026-11-16 |
+| Senior CSM | Fin | 3.63/5 | 2026-11-16 |
+
+---
+
+## Skipped — Title Filter / Location / Score
+
+- Greenhouse API targets (Fireblocks, Chainalysis, Circle, Coinbase, Wise, Nium, etc.) — network blocked; could not retrieve listings
+- BVNK Sales Director, Fintech & PSP — previously scanned 2026-06-16; Spanish language requirement disqualifies
+- Remotive engineering/analyst titles — not matching positive title filter
+- Himalayas listings other than Bridgewise — below threshold or on-site requirement
+
+---
+
+*Generated by career-ops scanner · 2026-11-19 · career-ops-santifer*
