@@ -970,3 +970,17 @@
 
 - [ ] https://himalayas.app/companies/bridgewise/jobs/regional-sales-director-south-africa-dubai | Bridgewise | Regional Sales Director, South Africa & Dubai [⭐ 4.50/5 — AI-powered capital markets data & analytics; MEA territory ✓; SA remote eligible ✓; posted 2026-11-18 (fresh) ✓; ⚠️ verify canonical URL — himalayas.app blocked in scanner]
 - [ ] https://resumegeni.com/jobs/sales-director-verto-11615852bc | Verto | Sales Director, South Africa [4.20/5 — cross-border FX & payments for African institutions; exceptional domain fit; ⚠️ ~Mar 2026 posting (likely stale); hybrid Cape Town listed — verify remote from JHB and still active]
+
+## Added 2026-11-23
+
+- [ ] https://job-boards.greenhouse.io/bvnk/jobs/5039557101 | BVNK | Customer Success Manager [3.90/5 — crypto stablecoin payments infrastructure for PSPs/exchanges/fintechs; CSM archetype #3; ⚠️ Cape Town, Malta or London preferred — verify full remote from JHB]
+- [ ] https://ripple.com/careers/all-jobs/job/8141304/ | Ripple | Customer Success Manager (EMEA, Ripple Treasury) [4.10/5 — Ripple Treasury B2B crypto payments product; CSM archetype #3; EMEA remote ✓; ⚠️ 4+ yrs customer-facing required — verify SA remote vs London preference]
+- [ ] https://ripple.com/careers/all-jobs/job/8304345/ | Ripple | Account Manager [4.05/5 — institutional crypto/payments; Account Manager archetype #3; ⚠️ London-based — verify SA remote eligibility]
+- [ ] https://remotive.com/remote/jobs/sales/account-executive-b2b-saas-data-solutions-5235490 | Remote Recruitment | Account Executive - B2B SaaS & Data Solutions [3.80/5 — SA remote ✓; non-fintech SaaS/data domain; AE archetype ✓; ⚠️ lower domain fit vs fintech-first roles]
+- [ ] https://remotive.com/remote/jobs/sales/enterprise-sales-6612391 | DesignThink Advisory | Enterprise Sales [4.00/5 — fintech infrastructure; globally remote ✓; 6-10+ yrs B2B enterprise sales in fintech/FX/payments required; ⚠️ verify comp range vs ZAR 1.8M walk-away]
+- [ ] https://remotive.com/remote/jobs/sales/vice-president-sales-6619508 | StackAdapt | Vice President, Sales (EMEA) [3.85/5 — VP seniority ✓; EMEA remote ✓; ⚠️ adtech/digital advertising domain, not fintech — deprioritise vs higher-scoring fintech entries]
+- [ ] https://remotive.com/remote/jobs/sales/emea-account-executive-6052978 | RHONDOS Inc | EMEA Account Executive [3.70/5 — EMEA remote ✓; €100k–€140k est.; ⚠️ domain and company type unverified — check before evaluating]
+- [ ] https://remotive.com/remote/jobs/sales/sales-director-international-5477434 | Chartbeat | Sales Director, International [3.75/5 — media analytics SaaS; Sales Director seniority ✓; ⚠️ not fintech domain; verify SA eligibility vs UK/Ireland preference]
+- [ ] https://careers.paystack.com/jobs/7785326-business-development-lead-south-africa | Paystack | Business Development Lead, South Africa [4.30/5 — Stripe-owned Africa payments fintech ✓; SA ✓; BD archetype #4; hybrid JHB/CPT likely; 10+ yrs enterprise BD in Africa payments required; ⭐ direct geography + domain fit]
+- [ ] https://job-boards.eu.greenhouse.io/payos/jobs/4366083101 | PayOS | Business Development Lead [4.15/5 — payments API fintech; Dubai, SA & EMEA remote ✓; 7+ yrs BD in fintech/FS/API-driven products required; verify comp vs ZAR 1.8M walk-away]
+- [ ] https://job-boards.eu.greenhouse.io/sportygroup/jobs/4750784101 | Sporty Group | Senior Business Development Manager - Payments [3.65/5 — EMEA remote ✓; payments BD role within online gaming/sports betting company; ⚠️ gaming domain, not fintech/capital markets — lower priority]
