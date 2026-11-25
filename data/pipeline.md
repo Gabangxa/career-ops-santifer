@@ -984,3 +984,8 @@
 - [ ] https://careers.paystack.com/jobs/7785326-business-development-lead-south-africa | Paystack | Business Development Lead, South Africa [4.30/5 — Stripe-owned Africa payments fintech ✓; SA ✓; BD archetype #4; hybrid JHB/CPT likely; 10+ yrs enterprise BD in Africa payments required; ⭐ direct geography + domain fit]
 - [ ] https://job-boards.eu.greenhouse.io/payos/jobs/4366083101 | PayOS | Business Development Lead [4.15/5 — payments API fintech; Dubai, SA & EMEA remote ✓; 7+ yrs BD in fintech/FS/API-driven products required; verify comp vs ZAR 1.8M walk-away]
 - [ ] https://job-boards.eu.greenhouse.io/sportygroup/jobs/4750784101 | Sporty Group | Senior Business Development Manager - Payments [3.65/5 — EMEA remote ✓; payments BD role within online gaming/sports betting company; ⚠️ gaming domain, not fintech/capital markets — lower priority]
+
+## Added 2026-11-25
+
+- [ ] https://job-boards.greenhouse.io/okx/jobs/6679810003 | OKX | Head of Sales, Europe (EEA) [4.80/5 — top-3 global crypto exchange; Head of Sales EEA commercial strategy; Netherlands remote ✓; archetype #2 ✓; institutional digital assets domain ✓; ⚠️ verify SA fully remote eligible vs Netherlands hub preference]
+- [ ] https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx | Euronext | Sales Director, Euronext FX [4.40/5 — FX electronic trading exchange; Sales Director archetype #2; exceptional domain match for Bloomberg FXGO + SGX FX background; ⚠️ London-based role — verify SA remote eligibility or relocation requirement]

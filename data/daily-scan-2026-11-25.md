@@ -1,0 +1,107 @@
+# Daily Scan — 2026-11-25
+
+**Scanner:** career-ops automated scan
+**Profile:** Sokhana Caza — Sales Director (Fintech / FX / Crypto)
+**Run time:** 2026-11-25
+
+---
+
+## ⚠️ Network Limitation Notice (persistent)
+
+The following domains remain **blocked in this cloud execution environment**:
+
+- `boards-api.greenhouse.io` — Greenhouse JSON APIs (Fireblocks, Chainalysis, Airwallex, Coinbase, Circle, Wise, Nium, Tipalti, Luno, Gemini — all 10 targets)
+- `site:` search operators did not reliably target specific job boards; most queries returned aggregator results (VirtualVocations, BuiltIn) rather than the target sites
+
+**Impact:** No live Greenhouse API data. Scan relied exclusively on web search engine snippets. This is the fourth consecutive scan with this limitation.
+
+**Recommended fix:** Add `boards-api.greenhouse.io` and direct board domains to the network allowlist in the cloud environment policy, or supplement with periodic local-session scans.
+
+---
+
+## Results Summary
+
+| Metric | Count |
+|--------|-------|
+| Search queries run | 11 (web search) + 2 (extended search) |
+| Greenhouse API fetches | 10 attempted — **all blocked** |
+| Raw results evaluated | ~80 URL snippets |
+| Title filter: passed | ~12 candidates |
+| After dedup vs pipeline + scan history | 2 genuinely new |
+| Added to pipeline | 2 |
+
+---
+
+## Top Matches
+
+| Rank | Score | Company | Role | Source | URL |
+|------|-------|---------|------|--------|-----|
+| 1 | 4.80 | OKX | Head of Sales, Europe (EEA) | Greenhouse | https://job-boards.greenhouse.io/okx/jobs/6679810003 |
+| 2 | 4.40 | Euronext | Sales Director, Euronext FX | Euronext Careers | https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx |
+
+---
+
+## Scoring Details
+
+### Rank 1 — OKX, Head of Sales, Europe (EEA) — 4.80
+
+**URL:** https://job-boards.greenhouse.io/okx/jobs/6679810003
+**Location:** Netherlands (Remote)
+
+| Dimension | Weight | Score | Rationale |
+|-----------|--------|-------|-----------|
+| Archetype fit | 35% | 5 | Head of Sales = archetype #2 |
+| Domain relevance | 25% | 5 | Top-3 global crypto exchange; institutional digital assets |
+| Seniority match | 20% | 5 | Head-level seniority |
+| Remote-friendly | 20% | 4 | Netherlands hub preferred; EMEA remote ✓; ⚠️ verify SA fully remote |
+
+**Weighted score: 5×0.35 + 5×0.25 + 5×0.20 + 4×0.20 = 1.75 + 1.25 + 1.00 + 0.80 = 4.80**
+
+Key fit signals: OKX operates across 100+ countries; institutional-grade exchange products including OTC, futures, options. EEA commercial strategy ownership. Sokhana's Bloomberg + SGX FX institutional sales background maps directly. ⚠️ Verify SA-remote eligibility vs Netherlands hub preference.
+
+---
+
+### Rank 2 — Euronext, Sales Director – Euronext FX — 4.40
+
+**URL:** https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx
+**Location:** London, UK
+
+| Dimension | Weight | Score | Rationale |
+|-----------|--------|-------|-----------|
+| Archetype fit | 35% | 5 | Sales Director = archetype #2 |
+| Domain relevance | 25% | 5 | FX electronic trading exchange — direct Bloomberg/SGX FX domain match |
+| Seniority match | 20% | 5 | Director-level seniority |
+| Remote-friendly | 20% | 2 | London-based role; hybrid expected; SA remote not confirmed |
+
+**Weighted score: 5×0.35 + 5×0.25 + 5×0.20 + 2×0.20 = 1.75 + 1.25 + 1.00 + 0.40 = 4.40**
+
+Key fit signals: Euronext FX is a leading pan-European FX trading venue. Sales Director of an FX electronic trading platform is the closest possible archetype match for Sokhana's 10+ years at Bloomberg FXGO and SGX FX. ⚠️ London-based — verify if SA fully remote is negotiable. High value even if relocation is required only occasionally.
+
+---
+
+## Skipped (by category)
+
+**Title filter — no match:**
+- Databento | Financial Data Sales Associate, EMEA (title not in positive list)
+- Lifted | Sales Director, EMEA (staffing/HR tech workforce solutions, not fintech)
+
+**Duplicates — already in pipeline:**
+- Blockstream | Account Executive, Europe (Remote) — added 2026-11-13
+- Fireblocks | Account Executive, Payments (Africa) — added 2026-09-16
+- BVNK | Customer Success Manager — added 2026-11-23
+- Zero Hash | VP Sales, EMEA — added 2026-11-16
+- TRM Labs | Account Manager, EMEA Private Sector — added 2026-11-13
+- Customer.io | Senior Director, Sales — added 2026-05-13
+- Grafana Labs | Regional Sales Director, Enterprise Central EMEA — added 2026-05-04
+- BVNK | Sales Director, Banking — multiple prior entries
+- AlphaSense | Account Executive, Financial Services — skipped_dup 2026-05-13
+- Notabene | Customer Success Manager EMEA (96233) — skipped_dup 2026-11-13
+
+**Location disqualified (no remote signal):**
+- LSEG | EMEA Head of Sales, Workflow Solutions (London; in-office per listing; no remote signal found)
+- BMLL | Senior Sales Director, Enterprise Data Sales (London in-office)
+- DV Trading | VP/Director listings — NYC/Chicago on-site
+
+---
+
+*Generated by career-ops scanner · 2026-11-25 · career-ops-santifer*
