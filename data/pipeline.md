@@ -989,3 +989,12 @@
 
 - [ ] https://job-boards.greenhouse.io/okx/jobs/6679810003 | OKX | Head of Sales, Europe (EEA) [4.80/5 — top-3 global crypto exchange; Head of Sales EEA commercial strategy; Netherlands remote ✓; archetype #2 ✓; institutional digital assets domain ✓; ⚠️ verify SA fully remote eligible vs Netherlands hub preference]
 - [ ] https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx | Euronext | Sales Director, Euronext FX [4.40/5 — FX electronic trading exchange; Sales Director archetype #2; exceptional domain match for Bloomberg FXGO + SGX FX background; ⚠️ London-based role — verify SA remote eligibility or relocation requirement]
+
+## Added 2026-12-04
+
+- [ ] https://job-boards.greenhouse.io/fireblocks/jobs/4625806006 | Fireblocks | Account Executive, Payments [4.60/5 — NEW listing ID distinct from 4600936006; Fireblocks institutional digital assets; globally remote ✓; ⚠️ verify territory vs existing AE Payments entry in pipeline]
+- [ ] https://jobs.blockchaincapital.com/companies/kraken/jobs/71503668 | Kraken | Sr. Sales Manager, EMEA [4.40/5 — top-3 global crypto exchange; Sales Manager seniority ✓; EMEA remote covers Germany/Ireland/Poland/Portugal/Spain/Switzerland; ⚠️ SA not explicitly confirmed — find direct URL at kraken.com/careers and verify SA eligibility]
+- [ ] https://jobs.framework.ventures/companies/swell-network/jobs/77376812-sales-director-emea | Swell Network | Sales Director, EMEA [4.35/5 — Ethereum liquid staking protocol; Director seniority ✓; EMEA remote ✓; ⚠️ DeFi domain, not TradFi; verify comp vs ZAR 1.8M walk-away and find direct URL on swell.network careers]
+- [ ] https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx | Euronext | Sales Director, Euronext FX [4.20/5 — exceptional FX domain fit; Director seniority ✓; EMEA/APAC/US regional scope; ⚠️ LONDON-BASED — not remote from SA; include only if relocation or hybrid arrangement negotiable]
+- [ ] https://web3.career/customer-success-manager-emea-notabene/96233 | Notabene | Customer Success Manager, EMEA [4.00/5 — NEW listing (ID 96233 distinct from pipeline entry 86814); crypto compliance SaaS; EMEA remote ✓; $86k–$102k USD est.]
+- [ ] https://job-boards.greenhouse.io/blockstream/jobs/6898514 | Blockstream | Account Executive, Europe Remote [3.95/5 — Bitcoin/blockchain infrastructure; enterprise institutional sales; Europe remote ✓; ⚠️ verify SA eligibility — not all Europe-remote roles include SA]
