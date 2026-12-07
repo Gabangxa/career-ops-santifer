@@ -998,3 +998,10 @@
 - [ ] https://www.euronext.com/en/about/careers/job-offers/r27810-united-kingdom-sales-director-euronext-fx | Euronext | Sales Director, Euronext FX [4.20/5 — exceptional FX domain fit; Director seniority ✓; EMEA/APAC/US regional scope; ⚠️ LONDON-BASED — not remote from SA; include only if relocation or hybrid arrangement negotiable]
 - [ ] https://web3.career/customer-success-manager-emea-notabene/96233 | Notabene | Customer Success Manager, EMEA [4.00/5 — NEW listing (ID 96233 distinct from pipeline entry 86814); crypto compliance SaaS; EMEA remote ✓; $86k–$102k USD est.]
 - [ ] https://job-boards.greenhouse.io/blockstream/jobs/6898514 | Blockstream | Account Executive, Europe Remote [3.95/5 — Bitcoin/blockchain infrastructure; enterprise institutional sales; Europe remote ✓; ⚠️ verify SA eligibility — not all Europe-remote roles include SA]
+
+## Added 2026-12-07
+
+- [ ] https://job-boards.greenhouse.io/trmlabs/jobs/5565410004 | TRM Labs | Head of Customer Success [Remote globally distributed ✓ — blockchain analytics/crypto compliance; Head-level CS role; ⚠️ verify comp vs ZAR 1.8M walk-away and SA remote eligibility]
+- [ ] https://job-boards.greenhouse.io/trmlabs/jobs/5675590004 | TRM Labs | Customer Success Manager, EMEA [EMEA remote ✓ — blockchain analytics; CSM archetype #3; ⚠️ verify distinct from TRM Account Manager EMEA (4459331004) already in pipeline]
+- [ ] https://job-boards.greenhouse.io/trmlabs/jobs/5674423004 | TRM Labs | Customer Success Manager [⚠️ verify title — appears to be EMEA/scale CS role; blockchain analytics; EMEA remote ✓]
+- [ ] https://seedtable.com/jobs/11274 | Paymentology | Customer Success Manager [SA remote ✓ — programme management clients for payments platform; ⚠️ posted Jun 15, 2026 — verify still active before applying]
