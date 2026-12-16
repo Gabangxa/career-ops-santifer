@@ -1017,3 +1017,8 @@
 - [ ] https://job-boards.greenhouse.io/xapo61/jobs/7996976003 | Xapo Bank | Customer Success Team Lead, EMEA [4.5/5 — 100% remote crypto bank; CSM Team Lead for EMEA; ⚠️ Greenhouse direct access blocked in this session — verify still active before pursuing]
 - [ ] https://venturecareers.galaxy.com/companies/yellow-card-2/jobs/44504855 | Yellow Card | Senior Strategic Sales Manager [4.4/5 — Africa-focused stablecoin/crypto payments (20+ countries); Senior Strategic SM; SA-based candidate advantage; likely remote within Africa ✓]
 - [ ] https://remotive.com/remote/jobs/sales/account-executive-6801150 | Papaya Global | Account Executive [3.8/5 — global payroll/HR platform; AE role; fully remote; posted Dec 3 2026 (fresh); weaker domain fit — include only if pipeline is thin]
+
+## Added 2026-12-16
+
+- [ ] https://boards.greenhouse.io/sfox/jobs/7491262002 | SFOX | Director of Customer Success [3.80/5 — crypto prime brokerage/OTC trading; Director-level CS; ⚠️ Remote-US listed — verify SA eligibility; previously seen Aug 19 with unverified title, now confirmed "Director of Customer Success" from search snippet]
+- [ ] https://weworkremotely.com/remote-jobs/stripe-account-executive-nordics-hunter | Stripe | Account Executive, Nordics (Hunter) [3.60/5 — global payments fintech; 6+ yrs enterprise/fintech sales required; ⚠️ Nordics territory focus, not global; ⚠️⚠️ DEADLINE DEC 19, 2026 — apply immediately if pursuing]
