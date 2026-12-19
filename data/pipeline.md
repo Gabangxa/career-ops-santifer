@@ -1022,3 +1022,9 @@
 
 - [ ] https://boards.greenhouse.io/sfox/jobs/7491262002 | SFOX | Director of Customer Success [3.80/5 — crypto prime brokerage/OTC trading; Director-level CS; ⚠️ Remote-US listed — verify SA eligibility; previously seen Aug 19 with unverified title, now confirmed "Director of Customer Success" from search snippet]
 - [ ] https://weworkremotely.com/remote-jobs/stripe-account-executive-nordics-hunter | Stripe | Account Executive, Nordics (Hunter) [3.60/5 — global payments fintech; 6+ yrs enterprise/fintech sales required; ⚠️ Nordics territory focus, not global; ⚠️⚠️ DEADLINE DEC 19, 2026 — apply immediately if pursuing]
+
+## Added 2026-12-19
+- [ ] https://welovesalt.com/jobs/head-of-sales-714048 | Embedded finance / stablecoin payments (via Salt) | Head of Sales [4.2/5 — Head-level, fintech/stablecoin payments; ⚠️ remote scope/SA eligibility unverified; listing age unknown]
+- [ ] https://jobgether.com/offer/699de05ada7696de2f5d4029-director-sales-and-business-development | Devexperts | Director, Sales and Business Development [4.2/5 — financial markets/trading platform tech; Director; remote per snippet ⚠️ SA eligibility unverified]
+- [ ] https://careers-page.com/emerald-zebra-jobs/job/L7R6V965 | Emerald Zebra (recruiter) | VP of Sales (Fintech), Remote, Cyprus [4.0/5 — VP-level fintech; ⚠️ Cyprus-linked, remote scope unverified]
+- [ ] https://job-boards.greenhouse.io/sfox/jobs/8604797002 | sFOX | Head of Sales [3.9/5 — crypto prime brokerage/digital assets; Head-level; ⚠️ US/Remote — SA eligibility doubtful; other sFOX listings already seen]
